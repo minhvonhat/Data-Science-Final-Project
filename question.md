@@ -23,11 +23,14 @@ Bộ câu hỏi dưới đây được thiết kế bám sát cấu trúc thư m
 ### Câu 1 (`02_q01_xu_huong.ipynb`): Xu hướng mức độ nghiêm trọng và "điểm mù chết người" theo loại đường
 
 * **Câu hỏi nghiên cứu:**
-  > Trong giai đoạn 2005–2015, dù tổng số vụ tai nạn tại Anh giảm mạnh, tỷ lệ tai nạn nghiêm trọng ($\text{KSI\_Rate}$) biến động ra sao theo thời gian, và sự đối lập giữa mức độ va chạm liên hoàn (số phương tiện/vụ) với tỷ lệ tử vong trên mỗi phương tiện giữa các loại đường (`Road_Type`) có giữ nguyên sau khi kiểm soát giới hạn tốc độ (`Speed_limit`) và khu vực đô thị/nông thôn (`Urban_or_Rural_Area`) hay không?
+  > Với cùng giới hạn tốc độ và khu vực thành thị/nông thôn thì mức độ va chạm liên hoàn (số phương tiện/vụ) và tỷ lệ thương vong nghiêm trọng (KSI_Rate) khác biệt như thế nào giữa các loại đường (road_type)?
+
+  
+  
 
 * **Động lực & Giá trị ra quyết định (Motivation):**
   * **Đối tượng hưởng lợi:** Bộ Giao thông vận tải Anh (DfT), hội đồng quy hoạch hạ tầng địa phương và doanh nghiệp bảo hiểm xe cơ giới.
-  * **Quyết định thực tế:** Giúp phân bổ ngân sách an toàn giao thông đúng trọng tâm — ưu tiên **cải tạo hình học nút giao/vòng xuyến** ở các tuyến nội đô va chạm nhiều xe nhưng nhẹ, và **hạ giới hạn tốc độ / lắp camera phạt nguội** tại đường hai chiều nông thôn (`Single carriageway`, $60\text{ mph}$) nơi ít va chạm liên hoàn nhưng tỷ lệ chết người cao nhất.
+  * **Quyết định thực tế:** Giúp phân bổ ngân sách an toàn giao thông đúng trọng tâm — ưu tiên **cải tạo hình học nút giao/vòng xuyến** ở các tuyến nội đô va chạm nhiều xe nhưng nhẹ, và **hạ giới hạn tốc độ / lắp camera phạt nguội** tại điểm có tỷ lệ chết người cao nhất.
 
 * **Lộ trình triển khai đạt tiêu chí:**
   * **D1 (Combining data):** Sử dụng bảng ghép `accident_counts.csv` (tổng hợp từ `Accidents`, `Vehicles`, `Casualties`), kiểm chứng số dòng khớp khóa và ánh xạ nhãn từ `contextCSVs/Road_Type.csv`.
