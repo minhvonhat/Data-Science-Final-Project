@@ -9,3 +9,4 @@
 | 2026-11-25 | OpenAI Codex | Đối chiếu sườn khám phá dữ liệu với mục 3.2 của đề bài. | Bổ sung các đề mục và gợi ý kiểm tra trong notebook 01. Nhóm chạy kiểm tra và tự viết nhận xét trên dữ liệu thật. |
 | 2026-11-26 | Google Gemini | Trong thực tế người phân tích dữ liệu cần quan tâm đến những yếu tố nào của bảng dữ liệu về tai nạn. | Hiểu được các yếu tố quan trọng trong bảng dữ liệu về tai nạn giao thông để đặt câu hỏi chính xác về vấn đề cần quan tâm. |
 | 2026-11-27 | OpenAI Codex | Đồng bộ bộ câu hỏi mới với notebook, mã chuẩn bị dữ liệu và phân công. | Dùng mã đọc, kiểm tra và ghép bảng cùng sườn câu hỏi. Các thành viên tự thực hiện phân tích và đánh giá trên dữ liệu thật. |
+|2026-12-02| Google Gemini| Hỗ trợ tôi các thư viện và công cụ để vẽ biểu đồ theo phân tích hiện tại của tôi| Có đủ thông tin để vẽ biểu đồ theo phân tích hiện tại.|
